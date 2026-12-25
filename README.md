@@ -1,28 +1,59 @@
-<!--
-**Git-Aarya/Git-Aarya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://archytas.tech">
+    <img src="assets/hero.svg" alt="Aarya Chaurasia — Building native AI tools, multi-agent systems &amp; quant software at Archytas" width="100%" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://archytas.tech"><img src="https://img.shields.io/badge/Archytas-archytas.tech-0047ff?style=flat-square" alt="Archytas" /></a>
+  <a href="https://aarya.ch"><img src="https://img.shields.io/badge/Portfolio-aarya.ch-0f1117?style=flat-square&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aarya-chaurasia"><img src="https://img.shields.io/badge/LinkedIn-aarya--chaurasia-0f1117?style=flat-square&logo=linkedin&logoColor=5b8cff" alt="LinkedIn" /></a>
+  <a href="https://github.com/Git-Aarya/MirrorBridge"><img src="https://img.shields.io/badge/Flagship-MirrorBridge-0f1117?style=flat-square&logo=rust&logoColor=5b8cff" alt="MirrorBridge" /></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
+### About
 
-<!--
-# 💻 Tech Stack:
-Languages:  
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)  ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)  ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+Building fast **native AI tools**, **multi-agent workflows**, and **quantitative / ML systems**.
+Founder at [**Archytas**](https://archytas.tech) — turning repetitive operational work into reliable, human-in-the-loop AI systems.
 
-ML/DL:  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)  ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)  
+---
 
-Design:  
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)  ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)  ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)  ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+### Selected Work
 
--->
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| [**MirrorBridge**](https://github.com/Git-Aarya/MirrorBridge) | ~4.2 MB native PC screen, bidirectional headset audio & live caption bridge for Gemini Live & ChatGPT Voice (Windows, macOS, Android, iOS) | `Rust` · `Tauri` · `Kotlin` · `SwiftUI` |
+| [**agent-bridge-mcp**](https://github.com/Git-Aarya/agent-bridge-mcp) | On-demand MCP server & live IDE dashboard connecting Claude Code, Gemini, and Codex across any workspace | `JavaScript` · `MCP` · `Node.js` |
+| [**XAIQUANT**](https://github.com/Git-Aarya/XAIQUANT) | Explainable algorithmic trading system combining sentiment analysis and time-series forecasting | `Python` · `Quant ML` |
+| [**AeroMetrix**](https://github.com/Git-Aarya/AeroMetrix) | Desktop application for analyzing and visualizing high-fidelity drone flight telemetry | `C#` · `Desktop` |
+
+---
+
+### Core Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-0f1117?style=flat-square&logo=rust&logoColor=5b8cff" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-0f1117?style=flat-square&logo=typescript&logoColor=5b8cff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-0f1117?style=flat-square&logo=python&logoColor=5b8cff" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-0f1117?style=flat-square&logo=kotlin&logoColor=5b8cff" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Swift-0f1117?style=flat-square&logo=swift&logoColor=5b8cff" alt="Swift" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0f1117?style=flat-square&logo=cplusplus&logoColor=5b8cff" alt="C++" />
+  <img src="https://img.shields.io/badge/R-0f1117?style=flat-square&logo=r&logoColor=5b8cff" alt="R" />
+  <img src="https://img.shields.io/badge/SQL-0f1117?style=flat-square&logo=postgresql&logoColor=5b8cff" alt="SQL" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Tauri-0f1117?style=flat-square&logo=tauri&logoColor=c8cbd6" alt="Tauri" />
+  <img src="https://img.shields.io/badge/React-0f1117?style=flat-square&logo=react&logoColor=c8cbd6" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0f1117?style=flat-square&logo=nextdotjs&logoColor=c8cbd6" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PyTorch-0f1117?style=flat-square&logo=pytorch&logoColor=c8cbd6" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Node.js-0f1117?style=flat-square&logo=nodedotjs&logoColor=c8cbd6" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Docker-0f1117?style=flat-square&logo=docker&logoColor=c8cbd6" alt="Docker" />
+</p>
+
+---
+
+<p align="center">
+  <sub>Building at <a href="https://archytas.tech"><strong>Archytas</strong></a> · Always open to collaborating on fast native tools &amp; AI systems.</sub>
+</p>
